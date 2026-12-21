@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 720" width="560" height="720" role="img" font-family="-apple-system, 'PingFang SC', 'Segoe UI', sans-serif">
+  <title>LongShot 长截图 — 主页功能入口界面示意图</title>
+  <desc>展示 iPhone 上的主页列表，含相册多图拼接、录屏转长图、网页长截图、图片编辑四个入口。</desc>
+  <defs>
+    <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef1f6"/><stop offset="1" stop-color="#dfe4ec"/></linearGradient>
+  </defs>
+  <rect width="560" height="720" fill="url(#lg)"/>
+  <rect x="130" y="18" width="300" height="684" rx="44" fill="#1b1e24"/>
+  <rect x="137" y="25" width="286" height="670" rx="39" fill="#f2f2f7"/>
+  <rect x="248" y="33" width="64" height="18" rx="9" fill="#1b1e24"/>
+  <text x="158" y="47" font-size="11" fill="#1b1f27" font-weight="600">9:41</text>
+  <text x="366" y="47" text-anchor="end" font-size="10" fill="#1b1f27">▮▮▮ ᯤ ▰</text>
+  <!-- large title -->
+  <text x="152" y="92" font-size="28" fill="#1b1f27" font-weight="700">长截图</text>
+  <!-- section -->
+  <text x="152" y="124" font-size="11" fill="#8a93a3">长截图</text>
+  <rect x="152" y="134" width="256" height="52" rx="12" fill="#ffffff"/>
+  <rect x="164" y="146" width="28" height="28" rx="8" fill="#eef3ff"/>
+  <text x="178" y="166" text-anchor="middle" font-size="15" fill="#3b6fe0">▧</text>
+  <text x="204" y="166" font-size="13" fill="#1b1f27" font-weight="500">相册多图拼接</text>
+  <text x="392" y="166" text-anchor="end" font-size="16" fill="#c4c9d2">›</text>
+  <rect x="152" y="192" width="256" height="52" rx="12" fill="#ffffff"/>
+  <rect x="164" y="204" width="28" height="28" rx="8" fill="#ffefe9"/>
+  <text x="178" y="224" text-anchor="middle" font-size="15" fill="#e2610a">●</text>
+  <text x="204" y="224" font-size="13" fill="#1b1f27" font-weight="500">录屏转长图</text>
+  <text x="392" y="224" text-anchor="end" font-size="16" fill="#c4c9d2">›</text>
+  <rect x="152" y="250" width="256" height="52" rx="12" fill="#ffffff"/>
+  <rect x="164" y="262" width="28" height="28" rx="8" fill="#eaf6f0"/>
+  <text x="178" y="282" text-anchor="middle" font-size="15" fill="#2a9d5e">◎</text>
+  <text x="204" y="282" font-size="13" fill="#1b1f27" font-weight="500">网页长截图</text>
+  <text x="392" y="282" text-anchor="end" font-size="16" fill="#c4c9d2">›</text>
+  <rect x="152" y="308" width="256" height="52" rx="12" fill="#ffffff"/>
+  <rect x="164" y="320" width="28" height="28" rx="8" fill="#f3ecfa"/>
+  <text x="178" y="340" text-anchor="middle" font-size="15" fill="#8a4fc0">✎</text>
+  <text x="204" y="340" font-size="13" fill="#1b1f27" font-weight="500">图片编辑</text>
+  <text x="392" y="340" text-anchor="end" font-size="16" fill="#c4c9d2">›</text>
+  <!-- footer note -->
+  <rect x="152" y="386" width="256" height="56" rx="12" fill="#eaf6f0"/>
+  <circle cx="170" cy="414" r="8" fill="#2a9d5e"/><text x="170" y="418" text-anchor="middle" font-size="10" fill="#ffffff">✓</text>
+  <text x="186" y="411" font-size="10.5" fill="#1a7f3c" font-weight="600">纯本地处理</text>
+  <text x="186" y="428" font-size="9.5" fill="#4a8f68">所有拼接都在本机完成</text>
+  <text x="186" y="440" font-size="9.5" fill="#4a8f68">不上传任何图片</text>
+  <!-- illustration: long screenshot -->
+  <rect x="200" y="474" width="160" height="180" rx="10" fill="#ffffff" stroke="#e3e7ee"/>
+  <rect x="210" y="484" width="140" height="30" rx="6" fill="#3b6fe0"/>
+  <text x="280" y="503" text-anchor="middle" font-size="9" fill="#ffffff" font-weight="600">聊天记录</text>
+  <rect x="210" y="522" width="96" height="14" rx="5" fill="#eef0f4"/>
+  <rect x="254" y="544" width="96" height="14" rx="5" fill="#d8e7ff"/>
+  <rect x="210" y="566" width="120" height="14" rx="5" fill="#eef0f4"/>
+  <rect x="234" y="588" width="106" height="14" rx="5" fill="#d8e7ff"/>
+  <rect x="210" y="610" width="80" height="14" rx="5" fill="#eef0f4"/>
+  <rect x="210" y="632" width="130" height="14" rx="5" fill="#eef0f4"/>
+  <path d="M280 668 v6 m-4 -4 l4 4 4 -4" fill="none" stroke="#9aa3b2" stroke-width="1.5"/>
+  <rect x="252" y="660" width="56" height="4" rx="2" fill="#1b1e24"/>
+</svg>

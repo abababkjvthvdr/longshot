@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 720" width="560" height="720" role="img" font-family="-apple-system, 'PingFang SC', 'Segoe UI', sans-serif">
+  <title>LongShot 长截图 — 相册多图拼接界面示意图</title>
+  <desc>展示 iPhone 上的相册拼接页，含选图、已选数量与长图高度、开始拼接、预览编辑保存流程。</desc>
+  <defs>
+    <linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef1f6"/><stop offset="1" stop-color="#dfe4ec"/></linearGradient>
+  </defs>
+  <rect width="560" height="720" fill="url(#lg2)"/>
+  <rect x="130" y="18" width="300" height="684" rx="44" fill="#1b1e24"/>
+  <rect x="137" y="25" width="286" height="670" rx="39" fill="#f2f2f7"/>
+  <rect x="248" y="33" width="64" height="18" rx="9" fill="#1b1e24"/>
+  <text x="158" y="47" font-size="11" fill="#1b1f27" font-weight="600">9:41</text>
+  <text x="366" y="47" text-anchor="end" font-size="10" fill="#1b1f27">▮▮▮ ᯤ ▰</text>
+  <!-- nav -->
+  <text x="152" y="84" font-size="15" fill="#3b6fe0" font-weight="600">‹ 返回</text>
+  <text x="280" y="84" text-anchor="middle" font-size="15" fill="#1b1f27" font-weight="600">相册拼接</text>
+  <text x="392" y="84" text-anchor="end" font-size="13" fill="#3b6fe0">完成</text>
+  <!-- select card -->
+  <rect x="152" y="100" width="256" height="56" rx="12" fill="#ffffff"/>
+  <rect x="164" y="112" width="30" height="30" rx="8" fill="#eef3ff"/>
+  <text x="179" y="132" text-anchor="middle" font-size="14" fill="#3b6fe0">▧</text>
+  <text x="204" y="132" font-size="11.5" fill="#1b1f27" font-weight="500">选择截图（按从上到下顺序）</text>
+  <text x="204" y="146" font-size="9" fill="#8a93a3">最多 30 张</text>
+  <!-- chosen thumbs -->
+  <text x="152" y="182" font-size="10.5" fill="#8a93a3" font-weight="600">已选 6 张 · 长图高度 3840 px</text>
+  <g>
+    <rect x="152" y="192" width="38" height="52" rx="5" fill="#3b5a8f"/><text x="171" y="222" text-anchor="middle" font-size="9" fill="#fff">1</text>
+    <rect x="196" y="192" width="38" height="52" rx="5" fill="#5a6b8f"/><text x="215" y="222" text-anchor="middle" font-size="9" fill="#fff">2</text>
+    <rect x="240" y="192" width="38" height="52" rx="5" fill="#7a5a8f"/><text x="259" y="222" text-anchor="middle" font-size="9" fill="#fff">3</text>
+    <rect x="284" y="192" width="38" height="52" rx="5" fill="#8f5a6b"/><text x="303" y="222" text-anchor="middle" font-size="9" fill="#fff">4</text>
+    <rect x="328" y="192" width="38" height="52" rx="5" fill="#5a8f6b"/><text x="347" y="222" text-anchor="middle" font-size="9" fill="#fff">5</text>
+    <rect x="372" y="192" width="36" height="52" rx="5" fill="#eef0f4" stroke="#cdd3dc" stroke-dasharray="3 2"/>
+    <text x="390" y="223" text-anchor="middle" font-size="16" fill="#8a93a3">＋</text>
+  </g>
+  <!-- stitch button -->
+  <rect x="152" y="258" width="256" height="40" rx="11" fill="#3b6fe0"/>
+  <text x="280" y="283" text-anchor="middle" font-size="13" fill="#ffffff" font-weight="600">✦  开始拼接</text>
+  <!-- result section -->
+  <text x="152" y="326" font-size="11" fill="#8a93a3">预览</text>
+  <rect x="152" y="336" width="256" height="44" rx="10" fill="#ffffff"/>
+  <text x="166" y="363" font-size="11.5" fill="#1b1f27">▢  查看长图预览</text>
+  <rect x="152" y="386" width="256" height="44" rx="10" fill="#ffffff"/>
+  <text x="166" y="413" font-size="11.5" fill="#8a4fc0">✎  编辑图片</text>
+  <rect x="152" y="436" width="256" height="44" rx="10" fill="#ffffff"/>
+  <text x="166" y="463" font-size="11.5" fill="#2a9d5e">↓  保存到相册</text>
+  <!-- long image preview -->
+  <rect x="214" y="500" width="132" height="160" rx="8" fill="#ffffff" stroke="#e3e7ee"/>
+  <rect x="222" y="508" width="116" height="24" rx="5" fill="#eef3ff"/>
+  <rect x="222" y="538" width="80" height="10" rx="4" fill="#eef0f4"/>
+  <rect x="258" y="554" width="80" height="10" rx="4" fill="#d8e7ff"/>
+  <rect x="222" y="570" width="100" height="10" rx="4" fill="#eef0f4"/>
+  <rect x="244" y="586" width="88" height="10" rx="4" fill="#d8e7ff"/>
+  <rect x="222" y="602" width="70" height="10" rx="4" fill="#eef0f4"/>
+  <rect x="222" y="618" width="110" height="10" rx="4" fill="#eef0f4"/>
+  <rect x="222" y="634" width="92" height="10" rx="4" fill="#d8e7ff"/>
+  <rect x="252" y="680" width="56" height="4" rx="2" fill="#1b1e24"/>
+</svg>

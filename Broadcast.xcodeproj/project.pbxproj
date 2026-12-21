@@ -1,0 +1,36 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		CD0000000000000000000001 /* SampleHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0000000000000000000002; };
+		CD0000000000000000000002 /* SampleHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Broadcast/SampleHandler.swift"; sourceTree = SOURCE_ROOT; };
+		CD0000000000000000000005 /* Broadcast.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = Broadcast.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD0000000000000000000003 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		CD0000000000000000000008 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (CD0000000000000000000001, ); runOnlyForDeploymentPostprocessing = 0; };
+		CD0000000000000000000009 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		CD0000000000000000000004 = {isa = PBXGroup; children = (CD0000000000000000000002, CD0000000000000000000005, ); sourceTree = "<group>"; };
+		CD0000000000000000000006 = {isa = PBXNativeTarget; buildConfigurationList = CD0000000000000000000012; buildPhases = (CD0000000000000000000008, CD0000000000000000000003, CD0000000000000000000009, ); buildRules = (); dependencies = (); name = Broadcast; productName = Broadcast; productReference = CD0000000000000000000005; productType = "com.apple.product-type.app-extension"; };
+		CD0000000000000000000007 = {isa = PBXProject; attributes = {TargetAttributes = {CD0000000000000000000006 = {CreatedOnToolsVersion = 16.0;};};}; buildConfigurationList = CD0000000000000000000013; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base, ); mainGroup = CD0000000000000000000004; productRefGroup = CD0000000000000000000004; projectDirPath = ""; projectRoot = ""; targets = (CD0000000000000000000006, ); };
+		CD0000000000000000000014 = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; }; name = Debug; };
+		CD0000000000000000000015 = {isa = XCBuildConfiguration; buildSettings = {IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; }; name = Release; };
+		CD0000000000000000000010 = {isa = XCBuildConfiguration; buildSettings = {
+			CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO;
+			INFOPLIST_FILE = Broadcast/Info.plist; MARKETING_VERSION = 1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.example.beacon.L79D44T586.longshot.broadcast;
+			PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1;
+			SKIP_INSTALL = YES; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+		}; name = Debug; };
+		CD0000000000000000000011 = {isa = XCBuildConfiguration; buildSettings = {
+			CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = NO;
+			INFOPLIST_FILE = Broadcast/Info.plist; MARKETING_VERSION = 1.0;
+			PRODUCT_BUNDLE_IDENTIFIER = com.example.beacon.L79D44T586.longshot.broadcast;
+			PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = 1;
+			SKIP_INSTALL = YES; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@executable_path/../../Frameworks");
+		}; name = Release; };
+		CD0000000000000000000012 = {isa = XCConfigurationList; buildConfigurations = (CD0000000000000000000010, CD0000000000000000000011, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		CD0000000000000000000013 = {isa = XCConfigurationList; buildConfigurations = (CD0000000000000000000014, CD0000000000000000000015, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = CD0000000000000000000007;
+}
